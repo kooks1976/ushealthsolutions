@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>US Health Solutions</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin:0;
+    padding:0;
+    background-color:#f7f7f7;
+    color:#333;
+  }
+  header {
+    background-color:#2a9d8f; /* Green theme, can switch to red (#e63946) or blue (#1d3557) */
+    color:white;
+    padding:20px 0;
+    text-align:center;
+  }
+  nav a {
+    color:white;
+    text-decoration:none;
+    margin: 0 15px;
+    font-weight:bold;
+  }
+  nav {
+    margin-top:10px;
+  }
+  section {
+    padding:40px 20px;
+    max-width:1000px;
+    margin:auto;
+  }
+  h1, h2 {
+    color:#2a9d8f;
+  }
+  .services, .contact {
+    background-color:white;
+    margin-bottom:30px;
+    padding:20px;
+    border-radius:8px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+  }
+  input, textarea, select {
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border-radius:4px;
+    border:1px solid #ccc;
+  }
+  button {
+    background-color:#2a9d8f;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    border-radius:4px;
+    cursor:pointer;
+    font-size:16px;
+  }
+  button:hover {
+    background-color:#21867a;
+  }
+  footer {
+    text-align:center;
+    padding:20px;
+    background:#ddd;
+    margin-top:20px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>US Health Solutions</h1>
+  <p>Your Health, Our Priority</p>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+    <a href="#booking">Book Now</a>
+  </nav>
+</header>
+
+<section id="home">
+  <h2>Welcome to US Health Solutions</h2>
+  <p>Providing reliable health insurance solutions tailored to your needs.</p>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>US Health Solutions is committed to helping individuals and families access affordable health coverage. We provide personalized assistance, expert advice, and a range of plans to fit your needs.</p>
+</section>
+
+<section id="services" class="services">
+  <h2>Our Services</h2>
+  <ul>
+    <li>Individual & Family Health Insurance</li>
+    <li>Medicare Plans</li>
+    <li>Supplemental Insurance</li>
+    <li>Enrollment Assistance & Consultations</li>
+  </ul>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact Us</h2>
+  <form id="contactForm">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <input type="tel" name="phone" placeholder="Your Phone Number">
+    <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<section id="booking" class="contact">
+  <h2>Book a Consultation</h2>
+  <form id="bookingForm">
+    <input type="text" name="name" placeholder="Full Name" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="date" name="date" required>
+    <input type="time" name="time" required>
+    <button type="submit">Book Now</button>
+  </form>
+</section>
+
+<footer>
+  <p>&copy; 2026 US Health Solutions | <a href="mailto:info@ushealthsolutions.us">info@ushealthsolutions.us</a></p>
+</footer>
+
+<script>
+  document.getElementById('contactForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    alert('Thank you for contacting us! We will get back to you shortly.');
+    this.reset();
+  });
+
+  document.getElementById('bookingForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    alert('Your consultation has been booked! We will email confirmation.');
+    this.reset();
+  });
+</script>
+
+</body>
+</html>
